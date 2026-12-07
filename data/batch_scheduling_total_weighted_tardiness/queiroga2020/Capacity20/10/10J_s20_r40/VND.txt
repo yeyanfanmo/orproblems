@@ -1,0 +1,50 @@
+Instance 1
+Time = 1.55
+UBTWT = 366
+LBTWT = 366
+
+Instance 2
+Time = 1.19
+UBTWT = 125
+LBTWT = 125
+
+Instance 3
+Time = 5.18
+UBTWT = 531
+LBTWT = 531
+
+Instance 4
+Time = 1.41
+UBTWT = 281
+LBTWT = 281
+
+Instance 5
+Time = 0.37
+UBTWT = 376
+LBTWT = 376
+
+Instance 6
+Time = 2.25
+UBTWT = 498
+LBTWT = 498
+
+Instance 7
+Time = 1.91
+UBTWT = 519
+LBTWT = 519
+
+Instance 8
+Time = 0.91
+UBTWT = 267
+LBTWT = 267
+
+Instance 9
+Time = 0.7
+UBTWT = 675
+LBTWT = 675
+
+Instance 10
+Time = 1.24
+UBTWT = 194
+LBTWT = 194
+

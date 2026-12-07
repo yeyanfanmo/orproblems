@@ -1,0 +1,25 @@
+Instance 1
+Time = 0
+UBTWT = 504
+LBTWT = 504
+
+Instance 2
+Time = 0
+UBTWT = 546
+LBTWT = 546
+
+Instance 3
+Time = 0
+UBTWT = 389
+LBTWT = 389
+
+Instance 4
+Time = 0
+UBTWT = 656
+LBTWT = 656
+
+Instance 5
+Time = 0
+UBTWT = 433
+LBTWT = 433
+
